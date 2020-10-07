@@ -23,8 +23,11 @@ The collegiate-facing portion of the platform. Historically more focused on [lea
 Also known as: [Season](#season)
 
 ## Season (*deprecated term*)
-Formerly known as: [League](#league)
+Formerly known as: [League](#league).
+
 Used to be synonymous w/ [League](#league) before issues arose w/ Riot over the terminology ([cross-link to Major Decision needed](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/20201007:-All-decisions-prior-to-the-creation-of-this-wiki)).
 
-As of 20201007, "Season" refers to a period of time (eg "The 2020-2021 Season") and is usually user-facing. "League" now denotes an actual [League](#league) where players compete.
+### As of 20201007
+* "Season" refers to a period of time (eg "The 2020-2021 Season") and is usually user-facing. "League" now denotes an actual [League](#league) where players compete.
+* In BE/FE codebases, "Season" is still the name of the model, though semantically it's a [League](#league)
 
