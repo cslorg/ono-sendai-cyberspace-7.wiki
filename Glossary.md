@@ -1,1 +1,30 @@
 # Glossary
+
+This glossary defines terms used in the codebases, in the broader CSL ecosystem, and by esports participants in general.
+
+When adding terms, please:
+1. keep them alphabetical
+1. provide a definition. If the term is an acronym, explain the acronym
+1. include any previous aliases for the term
+1. cross-reference to other terms as necessary
+
+## CSL
+Formerly: Collegiate Star League
+Umbrella organization for [CSL College](#csl-college), [CSL ESports](#csl-esports) and [CSL Services](#csl-services)
+
+## CSL College
+The collegiate-facing portion of the platform. Historically more focused on [league](http://example.com) play than [tournament](http://example.com) play, CSL College began as just "CSL" and was rebranded under the broader [CSL](#csl) umbrella after the company was [bought by Access Holdings](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/20201007:-All-decisions-prior-to-the-creation-of-this-wiki#2020-wgn-is-re-branded-as-csl-esports)
+
+## CSL Esports
+
+## CSL Services
+
+## League
+Also known as: [Season](#season)
+
+## Season (*deprecated term*)
+Formerly known as: [League](#league)
+Used to be synonymous w/ [League](#league) before issues arose w/ Riot over the terminology ([cross-link to Major Decision needed](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/20201007:-All-decisions-prior-to-the-creation-of-this-wiki)).
+
+As of 20201007, "Season" refers to a period of time (eg "The 2020-2021 Season") and is usually user-facing. "League" now denotes an actual [League](#league) where players compete.
+
