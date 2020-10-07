@@ -20,7 +20,14 @@ The collegiate-facing portion of the platform. Historically more focused on [lea
 ## CSL Services
 
 ## League
-Also known as: [Season](#season)
+Formerly known as: [Season](#season)
+
+
+
+Examples:
+* Dota 2 | Star League
+* CS:GO | Challenger Division
+  * This is the name of the actual _league_, which itself is inside of the Challenger [Division](#division)
 
 ## Season (*deprecated term*)
 Formerly known as: [League](#league).
