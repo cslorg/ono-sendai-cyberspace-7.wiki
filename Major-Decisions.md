@@ -1,1 +1,9 @@
 # Major Decisions
+
+This section captures major decisions on the project. To add a new decision:
+
+1. Create a new page titled with the format `YYYYMMDD: <description of decision>`
+2. Add a [markdown link](https://www.markdownguide.org/basic-syntax#links) to the list below as the *highest item*
+
+## Decisions List
+* 20201007: All decisions prior to the creation of this wiki
