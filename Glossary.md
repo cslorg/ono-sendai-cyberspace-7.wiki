@@ -61,3 +61,28 @@ As of 20201007
 * "League" now denotes an actual [League](#league) where players compete.
 * In BE/FE codebases, "Season" is still the name of the model, though semantically it's a [League](#league)
 
+## Sport
+Also known as: e-sport
+
+Also known as: "Game" in idiomatic gamer terminology
+
+**Not to be confused with** [game](#game) at the data-model level, a "sport" is what you think of when you think of a video game title. More specifically, it's a video game title which supports competitive play on the platform.
+
+Examples w/ acronyms:
+* valorant: VALORANT
+* gears: Gears of War
+* mtga: Magic: The Gathering Arena
+* sfv: Street Fighter V
+* nba: NBA
+* nhl: NHL
+* fortnite: Fortnite
+* madden: Madden
+* ow: Overwatch
+* rl: Rocket League
+* lol: League of Legends
+* sc2: StarCraft II
+* dota2: Dota 2
+* csgo: CS:GO
+* hs: Hearthstone
+* smash: Super Smash Bros.
+
