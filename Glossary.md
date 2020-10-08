@@ -62,7 +62,7 @@ As of 20201007
 * "Season" refers to a period of time (eg "The 2020-2021 Season") and is usually user-facing.
 * "League" now denotes an actual [League](#league) where players compete.
 * In BE/FE codebases, "Season" is still the name of the model, though semantically it's a [League](#league)
-
+* The FE has been updated to remove hardcoded value for `seasonYear`, using the `constants` hook. However, the value on the BE for the constants query is still hardcoded and will need to be updated to be dynamic. 
 
 ## Match
 
