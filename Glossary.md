@@ -36,6 +36,8 @@ As of 20201007
   * Open Division
   * Other Leagues
 
+## Game
+
 ## League
 Formerly known as: [Season](#season-season-year)
 
@@ -60,6 +62,10 @@ As of 20201007
 * "Season" refers to a period of time (eg "The 2020-2021 Season") and is usually user-facing.
 * "League" now denotes an actual [League](#league) where players compete.
 * In BE/FE codebases, "Season" is still the name of the model, though semantically it's a [League](#league)
+
+
+## Match
+
 
 ## Sport
 Also known as: e-sport
