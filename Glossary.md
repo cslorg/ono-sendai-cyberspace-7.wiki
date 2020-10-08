@@ -26,6 +26,8 @@ Formerly known as: WGN
 ## Division
 A tiered group of [leagues](#league) within a [season year](#season-season-year)
 
+See: [20200721: "Division" is made into a formal concept](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/20201007:-All-decisions-prior-to-the-creation-of-this-wiki#20200721-division-is-made-into-a-formal-concept)
+
 ## League
 Formerly known as: [Season](#season-season-year)
 
