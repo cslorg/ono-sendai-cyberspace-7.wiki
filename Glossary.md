@@ -22,7 +22,10 @@ The collegiate-facing portion of the platform. Historically more focused on [lea
 ## League
 Formerly known as: [Season](#season)
 
+A time-delimited (more accurately: [season](#season)-delimited) set of [matches](#match) within a [division](#division) in which a group of teams, possibly in the same [conference](#conference)(**NEEDS VERIFICATION**), compete for supremacy.
 
+### As of 20201007
+* Model still called "Season" in the BE/FE codebases (see [season](#season))
 
 Examples:
 * Dota 2 | Star League
@@ -35,6 +38,7 @@ Formerly known as: [League](#league).
 Used to be synonymous w/ [League](#league) before issues arose w/ Riot over the terminology ([cross-link to Major Decision needed](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/20201007:-All-decisions-prior-to-the-creation-of-this-wiki)).
 
 ### As of 20201007
-* "Season" refers to a period of time (eg "The 2020-2021 Season") and is usually user-facing. "League" now denotes an actual [League](#league) where players compete.
+* "Season" refers to a period of time (eg "The 2020-2021 Season") and is usually user-facing.
+* "League" now denotes an actual [League](#league) where players compete.
 * In BE/FE codebases, "Season" is still the name of the model, though semantically it's a [League](#league)
 
