@@ -32,8 +32,8 @@ Examples:
 * CS:GO | Challenger Division
   * This is the name of the actual _league_, which itself is inside of the Challenger [Division](#division)
 
-## Season (*deprecated term*)
-Formerly known as: [League](#league).
+## Season
+Formerly known as: [League](#league). Uses where "league" is more appropriate should be deprecated.
 
 Used to be synonymous w/ [League](#league) before issues arose w/ Riot over the terminology (**NEEDS CROSS-LINK TO MAJOR DECISION**).
 
