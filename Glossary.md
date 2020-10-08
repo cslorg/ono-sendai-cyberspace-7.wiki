@@ -41,7 +41,7 @@ As of 20201007
 ## League
 Formerly known as: [Season](#season-season-year)
 
-A time-delimited (more accurately: [season](#season-season-year)-delimited) set of [matches](#match) within a [division](#division) in which a group of teams, possibly in the same [conference](#conference)(**NEEDS VERIFICATION**), compete for supremacy.
+A time-delimited (more accurately: [season year](#season-season-year)-delimited) set of [matches](#match) within a [division](#division) in which a group of teams, possibly in the same [conference](#conference)(**NEEDS VERIFICATION**), compete for supremacy.
 
 As of 20201007
 * Model still called "Season" in the BE/FE codebases (see [season](#season-season-year))
