@@ -10,12 +10,16 @@ When adding terms, please:
 
 ## CSL
 Formerly: Collegiate Star League
+
 Umbrella organization for [CSL College](#csl-college), [CSL ESports](#csl-esports) and [CSL Services](#csl-services)
 
 ## CSL College
+Formerly known as: CSL
+
 The collegiate-facing portion of the platform. Historically more focused on [league](http://example.com) play than [tournament](http://example.com) play, CSL College began as just "CSL" and was rebranded under the broader [CSL](#csl) umbrella after the company was [bought by Access Holdings](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/20201007:-All-decisions-prior-to-the-creation-of-this-wiki#2020-wgn-is-re-branded-as-csl-esports)
 
 ## CSL Esports
+Formerly known as: WGN
 
 ## CSL Services
 
@@ -37,6 +41,7 @@ Examples:
 
 ## Season (Season Year)
 Formerly known as: [League](#league). Uses where "league" is more appropriate should be deprecated.
+
 Also known as: Season Year
 
 Used to be synonymous w/ [League](#league) before issues arose w/ Riot over the terminology (**NEEDS CROSS-LINK TO MAJOR DECISION**).
