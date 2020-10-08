@@ -28,6 +28,14 @@ A tiered group of [leagues](#league) within a [season year](#season-season-year)
 
 See: [20200721: "Division" is made into a formal concept](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/20201007:-All-decisions-prior-to-the-creation-of-this-wiki#20200721-division-is-made-into-a-formal-concept)
 
+As of 20201007
+* Divisions, from highest-to-lowest tier, are as follows:
+  * Star League
+    * Though it's called "Star League" for historical ties w/ "Collegiate Star League", this can be thought of as the "division of star leagues for all [sports](#sport)"
+  * Challenger Division
+  * Open Division
+  * Other Leagues
+
 ## League
 Formerly known as: [Season](#season-season-year)
 
