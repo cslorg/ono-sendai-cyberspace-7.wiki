@@ -52,7 +52,7 @@ Examples:
   * This is the name of the actual _league_, which itself is inside of the Challenger [Division](#division)
 
 ## Season (Season Year)
-Formerly known as: [League](#league). Uses where "league" is more appropriate should be deprecated.
+Now known as: [League](#league). Uses where "league" is more appropriate should be deprecated.
 
 Also known as: Season Year
 
