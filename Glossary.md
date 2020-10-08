@@ -20,15 +20,15 @@ The collegiate-facing portion of the platform. Historically more focused on [lea
 ## CSL Services
 
 ## Division
-A tiered group of [leagues](#league) within a [season year](#season)
+A tiered group of [leagues](#league) within a [season year](#season-season-year)
 
 ## League
-Formerly known as: [Season](#season)
+Formerly known as: [Season](#season-season-year)
 
-A time-delimited (more accurately: [season](#season)-delimited) set of [matches](#match) within a [division](#division) in which a group of teams, possibly in the same [conference](#conference)(**NEEDS VERIFICATION**), compete for supremacy.
+A time-delimited (more accurately: [season](#season-season-year)-delimited) set of [matches](#match) within a [division](#division) in which a group of teams, possibly in the same [conference](#conference)(**NEEDS VERIFICATION**), compete for supremacy.
 
 ### As of 20201007
-* Model still called "Season" in the BE/FE codebases (see [season](#season))
+* Model still called "Season" in the BE/FE codebases (see [season](#season-season-year))
 
 Examples:
 * Dota 2 | Star League
