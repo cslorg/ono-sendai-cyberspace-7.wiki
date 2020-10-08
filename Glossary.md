@@ -20,6 +20,7 @@ The collegiate-facing portion of the platform. Historically more focused on [lea
 ## CSL Services
 
 ## Division
+A tiered group of [leagues](#league) within a [season year](#season)
 
 ## League
 Formerly known as: [Season](#season)
@@ -34,8 +35,9 @@ Examples:
 * CS:GO | Challenger Division
   * This is the name of the actual _league_, which itself is inside of the Challenger [Division](#division)
 
-## Season
+## Season (Season Year)
 Formerly known as: [League](#league). Uses where "league" is more appropriate should be deprecated.
+Also known as: Season Year
 
 Used to be synonymous w/ [League](#league) before issues arose w/ Riot over the terminology (**NEEDS CROSS-LINK TO MAJOR DECISION**).
 
