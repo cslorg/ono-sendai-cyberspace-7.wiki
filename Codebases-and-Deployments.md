@@ -1,4 +1,4 @@
-# Codebases + Deployments
+# Codebases and Deployments
 
 
 ## Codebases
