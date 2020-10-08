@@ -8,5 +8,7 @@ Codebases within the [cslorg](https://github.com/cslorg) github org are named af
 
 ### [wintermute - CSL Platform V4 Frontend ](https://github.com/cslorg/wintermute)
 
+### [ono-sendai-cyberspace-7 - CSL Platform Wiki](https://github.com/cslorg/ono-sendai-cyberspace-7)
+
 
 ## Deployments
