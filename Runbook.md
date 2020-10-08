@@ -8,3 +8,5 @@ When adding a new task:
 1. Add a markdown link for the new page to the list below
 
 ## Tasks
+
+* [HOWTO: Add a task to the Runbook](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/HOWTO:-Add-a-task-to-the-Runbook)
