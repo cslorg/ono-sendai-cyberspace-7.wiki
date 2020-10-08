@@ -27,7 +27,7 @@ Formerly known as: [Season](#season-season-year)
 
 A time-delimited (more accurately: [season](#season-season-year)-delimited) set of [matches](#match) within a [division](#division) in which a group of teams, possibly in the same [conference](#conference)(**NEEDS VERIFICATION**), compete for supremacy.
 
-### As of 20201007
+As of 20201007
 * Model still called "Season" in the BE/FE codebases (see [season](#season-season-year))
 
 Examples:
@@ -41,7 +41,7 @@ Also known as: Season Year
 
 Used to be synonymous w/ [League](#league) before issues arose w/ Riot over the terminology (**NEEDS CROSS-LINK TO MAJOR DECISION**).
 
-### As of 20201007
+As of 20201007
 * "Season" refers to a period of time (eg "The 2020-2021 Season") and is usually user-facing.
 * "League" now denotes an actual [League](#league) where players compete.
 * In BE/FE codebases, "Season" is still the name of the model, though semantically it's a [League](#league)
