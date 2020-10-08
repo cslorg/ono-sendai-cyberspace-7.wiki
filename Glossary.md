@@ -19,6 +19,8 @@ The collegiate-facing portion of the platform. Historically more focused on [lea
 
 ## CSL Services
 
+## Division
+
 ## League
 Formerly known as: [Season](#season)
 
