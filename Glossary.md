@@ -35,7 +35,7 @@ Examples:
 ## Season (*deprecated term*)
 Formerly known as: [League](#league).
 
-Used to be synonymous w/ [League](#league) before issues arose w/ Riot over the terminology ([cross-link to Major Decision needed](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/20201007:-All-decisions-prior-to-the-creation-of-this-wiki)).
+Used to be synonymous w/ [League](#league) before issues arose w/ Riot over the terminology (**NEEDS CROSS-LINK TO MAJOR DECISION**).
 
 ### As of 20201007
 * "Season" refers to a period of time (eg "The 2020-2021 Season") and is usually user-facing.
