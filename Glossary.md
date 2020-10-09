@@ -66,7 +66,7 @@ As of 20201007
 * The FE has been updated to remove hardcoded value for `seasonYear`, using the `constants` hook. However, the value on the BE for the constants query is still hardcoded and will need to be updated to be dynamic. 
 
 ## Match
-
+A set of [games](#game) between 2 [teams](#team). Winner is usually determined via "best-of-N" [games](#game) (**NEEDS VERIFICATION**)
 
 ## Sport
 Also known as: e-sport
