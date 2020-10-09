@@ -8,6 +8,8 @@ When adding terms, please:
 1. include any previous aliases for the term
 1. cross-reference to other terms as necessary
 
+For legacy term definitions prior to the creation of this wiki, see the [old README for the BE](https://github.com/cslorg/neuromancer/blob/61725d7711d2b163d50f9a7687d3a72ff39c889e/README.md)
+
 ## CSL
 Formerly: Collegiate Star League
 
