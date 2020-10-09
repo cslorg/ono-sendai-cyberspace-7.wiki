@@ -4,7 +4,7 @@
 
 * The team decided to create a wiki to capture deep institutional and technical knowledge for CSL projects
 
-## 20200925: Decision to built both CSL Esports and CSL College sites through the same codebase (both FE and BE).
+## 20200925: Decision to build both CSL Esports and CSL College sites through the same codebase (both FE and BE).
 
 * Using ENV variable and conditional logic to distinguish between the 2 platforms.
 
