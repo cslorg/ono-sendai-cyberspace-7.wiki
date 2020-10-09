@@ -53,7 +53,7 @@ Examples:
   * This is the name of the actual _league_, which itself is inside of the Challenger [Division](#division)
 
 ## Season (Season Year)
-Now known as: [League](#league). Use "league" where it's more appropriate to do so.
+Now known as: [League](#league). Old references to "season" should be eventually be updated to use "league". New non-user-facing references to "season" should use "season year" instead.
 
 Also known as: Season Year
 
