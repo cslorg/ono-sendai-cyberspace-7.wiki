@@ -37,7 +37,7 @@ As of 20201007
   * Other Leagues
 
 ## Game
-Not to be confused with a [sport](#sport), a game is the _actual_ competitive event within a [match](#match) between two [teams](#team)
+**Not to be confused with** a [sport](#sport) at the data-model level, a game is the _actual_ competitive event within a [match](#match) between two [teams](#team)
 
 ## League
 Formerly known as: [Season](#season-season-year)
