@@ -2,9 +2,9 @@
 
 Codebases within the [cslorg](https://github.com/cslorg) github org are named after major elements within the cyberpunk genre. To-date, all repos have been named after elements from William Gibson's novel [Neuromancer](https://en.wikipedia.org/wiki/Neuromancer)
 
-### [neuromancer - CSL Platform V4 Backend](https://github.com/cslorg/neuromancer)
+## [neuromancer - CSL Platform V4 Backend](https://github.com/cslorg/neuromancer)
 
-CSL College
+**CSL College**
 
 * `master`
   * Not deployed
@@ -18,11 +18,11 @@ CSL College
   * URL: https://graphql.cstarleague.com
   * Linode IP: 45.79.84.40
 
-CSL Esports (**NOT YET DEPLOYED AS OF 20201009 **)
+**CSL Esports (NOT YET DEPLOYED AS OF 20201009)**
 
-### [wintermute - CSL Platform V4 Frontend ](https://github.com/cslorg/wintermute)
+## [wintermute - CSL Platform V4 Frontend ](https://github.com/cslorg/wintermute)
 
-CSL College
+**CSL College**
 
 * `master`
   * Not deployed
@@ -34,6 +34,6 @@ CSL College
 * `production`
   * URL: https://cstarleague.com
 
-CSL Esports (**NOT YET DEPLOYED AS OF 20201009 **)
+**CSL Esports (NOT YET DEPLOYED AS OF 20201009)**
 
 ### [ono-sendai-cyberspace-7 - CSL Platform Wiki](https://github.com/cslorg/ono-sendai-cyberspace-7)
