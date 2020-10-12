@@ -7,4 +7,4 @@ This section captures major decisions on the project. To add a new decision:
 
 ## Decisions List
 * [20201007: All decisions prior to the creation of this wiki](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/20201007:-All-decisions-prior-to-the-creation-of-this-wiki)
-* Week of 10/6 Change setting on GH repos to only allow squash + merge)
+* Week of 10/6 Change setting on GH repos to only allow squash + merge
