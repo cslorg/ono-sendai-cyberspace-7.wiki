@@ -10,3 +10,4 @@ When adding a new task:
 ## Tasks
 
 * [HOWTO: Add a task to the Runbook](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/HOWTO:-Add-a-task-to-the-Runbook)
+* [HOWTO: Reschedule a match](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/HOWTO:-Reschedule-a-match)
