@@ -1,0 +1,1 @@
+1. Make sure that any newly created notifications will have a proper `description` and `title` value that is returned in the Graphql `notification_type.rb` file.
