@@ -1,1 +1,3 @@
-1. Make sure that any newly created notifications will have a proper `description` and `title` value that is returned in the Graphql `notification_type.rb` file.
+1. Add a notification class that inherits from the base `Notification` class in `notification.rb`. Follow the examples of the other notifications.
+1. Make sure the `notification_name` is unique for a given record type. A key is generated from `${RECORD_CLASS}.${NOTIFICATION_NAME}`, which will be a notification's unique identifier.
+1. Make sure that any newly created notifications will have a proper `description` and `title` value that is returned in the Graphql `notification_type.rb` file. Otherwise the frontend will display the notification as a jumbled string.
