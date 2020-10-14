@@ -11,4 +11,4 @@ When adding a new task:
 
 * [HOWTO: Add a task to the Runbook](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/HOWTO:-Add-a-task-to-the-Runbook)
 * [HOWTO: Reschedule a match](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/HOWTO:-Reschedule-a-match)
-* [HOWTO: Add a system notification (WIP)](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/HOWTO:-Add-a-system-notification)
+* [HOWTO: Add a system notification](https://github.com/cslorg/ono-sendai-cyberspace-7/wiki/HOWTO:-Add-a-system-notification)
